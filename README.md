@@ -1,3 +1,1 @@
-# Aetherix-Linux
-Es un sistema operativo a base de Debían KDE con el escritorio de KDE plasma Gracias a todos.
-❤️
+Aetherix Linux es basado en Debían 13 KDE construido con la aplicación de Cubic Gracias a todos. Un agradecimiento especial para Meta AI por darme comandos que no sabía y ayudarme a corregir algunos bugs Gracias Meta IA P.D. Meta AI no es de Aetherix Linux, Meta AI es de Meta Platforms Gracias a todos ❤️
